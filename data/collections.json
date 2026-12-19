@@ -1,0 +1,1609 @@
+{
+  "sticker": [
+    {
+      "id": 1,
+      "name": "粗粗硬硬大海带",
+      "unlock": "与萨菲尔连结"
+    },
+    {
+      "id": 2,
+      "name": "法棍面包",
+      "unlock": "与佩恩连结"
+    },
+    {
+      "id": 3,
+      "name": "阿莫阿莫的口锥",
+      "unlock": "与阿莫阿莫连结"
+    },
+    {
+      "id": 4,
+      "name": "杂鱼海天使",
+      "unlock": "与阿莫阿莫连结"
+    },
+    {
+      "id": 5,
+      "name": "超大号栓剂",
+      "unlock": "与爱丽丝连结"
+    },
+    {
+      "id": 6,
+      "name": "红色药水",
+      "unlock": "与爱丽丝连结"
+    },
+    {
+      "id": 7,
+      "name": "小黄书",
+      "unlock": "与阿尔玛斯连结"
+    },
+    {
+      "id": 8,
+      "name": "艾伦的叉子",
+      "unlock": "与艾伦连结"
+    },
+    {
+      "id": 9,
+      "name": "魔术帽",
+      "unlock": "与艾美洛德连结"
+    },
+    {
+      "id": 10,
+      "name": "狼面具",
+      "unlock": "与加乌洛斯连结"
+    },
+    {
+      "id": 11,
+      "name": "蒲公英蛋包饭",
+      "unlock": "与艾美洛德连结"
+    },
+    {
+      "id": 12,
+      "name": "鸡蛋寿司",
+      "unlock": "与艾美洛德连结"
+    },
+    {
+      "id": 13,
+      "name": "南瓜灯饭团",
+      "unlock": "与艾美洛德连结"
+    },
+    {
+      "id": 14,
+      "name": "骷髅寿司",
+      "unlock": "与艾美洛德连结"
+    },
+    {
+      "id": 15,
+      "name": "切好的水果",
+      "unlock": "与萨菲尔连结"
+    },
+    {
+      "id": 16,
+      "name": "树莓派",
+      "unlock": "主线第1天剧情中获得"
+    },
+    {
+      "id": 17,
+      "name": "大蒜加倍鲜香拉面",
+      "unlock": "主线第1天剧情中获得"
+    },
+    {
+      "id": 18,
+      "name": "电能苏打",
+      "unlock": "与嘎库连结"
+    },
+    {
+      "id": 19,
+      "name": "魔石式充电器",
+      "unlock": "与嘎库连结"
+    },
+    {
+      "id": 20,
+      "name": "绿史莱姆",
+      "unlock": "与柯妮连结"
+    },
+    {
+      "id": 21,
+      "name": "香蕉皮",
+      "unlock": "与柯妮连结"
+    },
+    {
+      "id": 22,
+      "name": "红框眼镜",
+      "unlock": "与柯妮连结"
+    },
+    {
+      "id": 23,
+      "name": "魔法警察帽",
+      "unlock": "与柯妮连结"
+    },
+    {
+      "id": 24,
+      "name": "那须比原的茄子",
+      "unlock": "与狐白连结"
+    },
+    {
+      "id": 25,
+      "name": "绿色的叶子",
+      "unlock": "与狐白连结"
+    },
+    {
+      "id": 26,
+      "name": "拷贝伦",
+      "unlock": "与杰科特连结"
+    },
+    {
+      "id": 27,
+      "name": "镰马飞踢",
+      "unlock": "与朱艾莉萍克连结"
+    },
+    {
+      "id": 28,
+      "name": "毛",
+      "unlock": "与柴西卡连结"
+    },
+    {
+      "id": 29,
+      "name": "成绩单",
+      "unlock": "与廷格连结"
+    },
+    {
+      "id": 30,
+      "name": "魔枭霍罗尔",
+      "unlock": "与奈泽尔连结"
+    },
+    {
+      "id": 31,
+      "name": "催眠吊坠",
+      "unlock": "与潘普提连结"
+    },
+    {
+      "id": 32,
+      "name": "小星星",
+      "unlock": "与咪蒂尔连结"
+    },
+    {
+      "id": 33,
+      "name": "宝石",
+      "unlock": "与穆穆连结"
+    },
+    {
+      "id": 34,
+      "name": "红酒",
+      "unlock": "与鲁比连结"
+    },
+    {
+      "id": 35,
+      "name": "红酒瓶",
+      "unlock": "与玛尔斯连结"
+    },
+    {
+      "id": 36,
+      "name": "龙玉法杖",
+      "unlock": "与拉倪亚连结"
+    },
+    {
+      "id": 37,
+      "name": "大扇贝",
+      "unlock": "与露娜连结"
+    },
+    {
+      "id": 38,
+      "name": "月神法杖",
+      "unlock": "与鲁比连结"
+    },
+    {
+      "id": 39,
+      "name": "可可鱼",
+      "unlock": "后日谈「礼物」剧情中获得"
+    },
+    {
+      "id": 40,
+      "name": "杂斯",
+      "unlock": "后日谈「礼物」剧情中获得"
+    },
+    {
+      "id": 41,
+      "name": "嘴巴（大笑）",
+      "unlock": "达成真结局后获得"
+    },
+    {
+      "id": 42,
+      "name": "鼻血",
+      "unlock": "初始自带（游戏开始即拥有）"
+    },
+    {
+      "id": 43,
+      "name": "汗",
+      "unlock": "初始自带（游戏开始即拥有）"
+    },
+    {
+      "id": 44,
+      "name": "对话气泡",
+      "unlock": "初始自带（游戏开始即拥有）"
+    },
+    {
+      "id": 45,
+      "name": "愤怒",
+      "unlock": "初始自带（游戏开始即拥有）"
+    },
+    {
+      "id": 46,
+      "name": "喧闹",
+      "unlock": "初始自带（游戏开始即拥有）"
+    },
+    {
+      "id": 47,
+      "name": "问号",
+      "unlock": "初始自带（游戏开始即拥有）"
+    },
+    {
+      "id": 48,
+      "name": "惊讶",
+      "unlock": "初始自带（游戏开始即拥有）"
+    },
+    {
+      "id": 49,
+      "name": "音符",
+      "unlock": "初始自带（游戏开始即拥有）"
+    },
+    {
+      "id": 50,
+      "name": "笑声",
+      "unlock": "初始自带（游戏开始即拥有）"
+    },
+    {
+      "id": 51,
+      "name": "蝴蝶结",
+      "unlock": "与阿尔玛斯连结"
+    },
+    {
+      "id": 52,
+      "name": "脸红",
+      "unlock": "初始自带（游戏开始即拥有）"
+    },
+    {
+      "id": 53,
+      "name": "像素爱心",
+      "unlock": "初始自带（游戏开始即拥有）"
+    },
+    {
+      "id": 54,
+      "name": "闪闪亮亮",
+      "unlock": "初始自带（游戏开始即拥有）"
+    },
+    {
+      "id": 55,
+      "name": "元气UP～↑",
+      "unlock": "初始自带（游戏开始即拥有）"
+    },
+    {
+      "id": 56,
+      "name": "肉球",
+      "unlock": "初始自带（游戏开始即拥有）"
+    },
+    {
+      "id": 57,
+      "name": "LOVE",
+      "unlock": "初始自带（游戏开始即拥有）"
+    },
+    {
+      "id": 58,
+      "name": "德比伦表情【得意脸】",
+      "unlock": "初始自带（游戏开始即拥有）"
+    },
+    {
+      "id": 59,
+      "name": "德比伦表情【大惊】",
+      "unlock": "初始自带（游戏开始即拥有）"
+    },
+    {
+      "id": 60,
+      "name": "德比伦表情【思考中】",
+      "unlock": "初始自带（游戏开始即拥有）"
+    },
+    {
+      "id": 61,
+      "name": "长颈鹿表情【哭哭】",
+      "unlock": "初始自带（游戏开始即拥有）"
+    },
+    {
+      "id": 62,
+      "name": "恶魔翅膀",
+      "unlock": "与佩恩连结"
+    },
+    {
+      "id": 63,
+      "name": "天使翅膀",
+      "unlock": "与佩恩连结"
+    },
+    {
+      "id": 64,
+      "name": "爱心",
+      "unlock": "初始自带（游戏开始即拥有）"
+    },
+    {
+      "id": 65,
+      "name": "玛奇的相机",
+      "unlock": "与玛奇连结"
+    },
+    {
+      "id": 66,
+      "name": "薄荷蛋糕",
+      "unlock": "与薄荷连结"
+    },
+    {
+      "id": 67,
+      "name": "催眠薄荷",
+      "unlock": "与薄荷连结"
+    },
+    {
+      "id": 68,
+      "name": "叉叉兔",
+      "unlock": "后日谈与阿莫阿莫的剧情中获得"
+    },
+    {
+      "id": 69,
+      "name": "梦魔眼罩",
+      "unlock": "后日谈与阿莫阿莫的剧情中获得"
+    },
+    {
+      "id": 70,
+      "name": "灵魂收割者",
+      "unlock": "后日谈与哈德斯塔的剧情中获得"
+    },
+    {
+      "id": 71,
+      "name": "兔女郎发箍",
+      "unlock": "与朱艾莉萍克连结"
+    },
+    {
+      "id": 72,
+      "name": "女仆发箍",
+      "unlock": "与朱艾莉萍克连结"
+    },
+    {
+      "id": 73,
+      "name": "迷你蝴蝶结",
+      "unlock": "后日谈与哈德斯塔的剧情中获得"
+    },
+    {
+      "id": 74,
+      "name": "格拉迪乌斯之枪",
+      "unlock": "后日谈与BBB的剧情中获得"
+    },
+    {
+      "id": 75,
+      "name": "布布泡饭",
+      "unlock": "后日谈与BBB的剧情中获得"
+    },
+    {
+      "id": 76,
+      "name": "魔法蝴蝶结",
+      "unlock": "后日谈与纳扎尔的剧情中获得"
+    },
+    {
+      "id": 77,
+      "name": "杂鱼龙",
+      "unlock": "后日谈与D·Red的剧情中获得"
+    },
+    {
+      "id": 78,
+      "name": "铃铛",
+      "unlock": "主线第0天剧情中获得"
+    },
+    {
+      "id": 79,
+      "name": "魔笛",
+      "unlock": "主线第1天剧情中获得"
+    },
+    {
+      "id": 80,
+      "name": "方格旗",
+      "unlock": "主线第2天剧情中获得"
+    },
+    {
+      "id": 81,
+      "name": "福从之戒",
+      "unlock": "第3天剧情中获得"
+    },
+    {
+      "id": 82,
+      "name": "祓串",
+      "unlock": "愚人节时第0天剧情获得"
+    },
+    {
+      "id": 83,
+      "name": "纸扇",
+      "unlock": "与柴西卡连结"
+    },
+    {
+      "id": 84,
+      "name": "匕首",
+      "unlock": "与雷伊连结"
+    },
+    {
+      "id": 85,
+      "name": "召唤师的手1",
+      "unlock": "与莉莉卡连结"
+    },
+    {
+      "id": 86,
+      "name": "召唤师的手2",
+      "unlock": "与莉莉卡连结"
+    },
+    {
+      "id": 87,
+      "name": "召唤师的手3",
+      "unlock": "与莉莉卡连结"
+    },
+    {
+      "id": 88,
+      "name": "召唤师的手4",
+      "unlock": "第3天剧情中获得"
+    },
+    {
+      "id": 89,
+      "name": "魔杖",
+      "unlock": "与莉莉卡连结"
+    },
+    {
+      "id": 90,
+      "name": "德比伦的邪眼",
+      "unlock": "后日谈与德比伦的剧情中获得"
+    },
+    {
+      "id": 91,
+      "name": "BBB的邪口",
+      "unlock": "后日谈与BBB的剧情中获得"
+    },
+    {
+      "id": 92,
+      "name": "纳扎尔的邪眼",
+      "unlock": "后日谈与纳扎尔的剧情中获得"
+    },
+    {
+      "id": 93,
+      "name": "玛喵的邪眼",
+      "unlock": "后日谈与玛喵的剧情中获得"
+    },
+    {
+      "id": 94,
+      "name": "D·Red的邪口",
+      "unlock": "后日谈与D·Red的剧情中获得"
+    },
+    {
+      "id": 95,
+      "name": "哈德斯塔的邪眼",
+      "unlock": "后日谈与哈德斯塔的剧情中获得"
+    },
+    {
+      "id": 96,
+      "name": "库皮亚多艾露的真视之瞳",
+      "unlock": "主线第0天剧情中获得（第2周目及以后）"
+    },
+    {
+      "id": 97,
+      "name": "核",
+      "unlock": "进入END 27"
+    },
+    {
+      "id": 98,
+      "name": "德比伦表情【流泪】",
+      "unlock": "初始自带（游戏开始即拥有）"
+    },
+    {
+      "id": 99,
+      "name": "德比伦表情【震惊】",
+      "unlock": "初始自带（游戏开始即拥有）"
+    },
+    {
+      "id": 100,
+      "name": "德比伦表情【呕吐】",
+      "unlock": "初始自带（游戏开始即拥有）"
+    },
+    {
+      "id": 101,
+      "name": "猫咪表情【爱心】",
+      "unlock": "初始自带（游戏开始即拥有）"
+    },
+    {
+      "id": 102,
+      "name": "恶魔发箍",
+      "unlock": "初始自带（游戏开始即拥有）"
+    },
+    {
+      "id": 103,
+      "name": "德比伦贴纸",
+      "unlock": "后日谈第2天剧情中获得"
+    },
+    {
+      "id": 104,
+      "name": "库皮亚多艾露贴纸",
+      "unlock": "后日谈第2天剧情中获得"
+    },
+    {
+      "id": 105,
+      "name": "BBB贴纸",
+      "unlock": "后日谈第2天剧情中获得"
+    },
+    {
+      "id": 106,
+      "name": "阿莫阿莫贴纸",
+      "unlock": "后日谈第2天剧情中获得"
+    },
+    {
+      "id": 107,
+      "name": "纳扎尔贴纸",
+      "unlock": "后日谈第2天剧情中获得"
+    },
+    {
+      "id": 108,
+      "name": "玛喵贴纸",
+      "unlock": "后日谈第2天剧情中获得"
+    },
+    {
+      "id": 109,
+      "name": "D·Red贴纸",
+      "unlock": "后日谈第2天剧情中获得"
+    },
+    {
+      "id": 110,
+      "name": "哈德斯塔贴纸",
+      "unlock": "后日谈第2天剧情中获得"
+    },
+    {
+      "id": 111,
+      "name": "天纲",
+      "unlock": "后日谈第1天剧情中获得"
+    },
+    {
+      "id": 112,
+      "name": "阴影",
+      "unlock": "初始自带（游戏开始即拥有）"
+    },
+    {
+      "id": 113,
+      "name": "失落",
+      "unlock": "初始自带（游戏开始即拥有）"
+    },
+    {
+      "id": 114,
+      "name": "双心",
+      "unlock": "初始自带（游戏开始即拥有）"
+    },
+    {
+      "id": 115,
+      "name": "嘴巴（露齿笑）",
+      "unlock": "达成真结局后获得"
+    },
+    {
+      "id": 116,
+      "name": "嘴巴（三角）",
+      "unlock": "达成真结局后获得"
+    },
+    {
+      "id": 117,
+      "name": "嘴巴（微笑）",
+      "unlock": "达成真结局后获得"
+    },
+    {
+      "id": 118,
+      "name": "嘴巴（四角）",
+      "unlock": "达成真结局后获得"
+    },
+    {
+      "id": 119,
+      "name": "眼睛（阴沉）",
+      "unlock": "达成真结局后获得"
+    },
+    {
+      "id": 120,
+      "name": "眼睛（闭上）",
+      "unlock": "达成真结局后获得"
+    },
+    {
+      "id": 121,
+      "name": "眼睛（震惊）",
+      "unlock": "达成真结局后获得"
+    },
+    {
+      "id": 122,
+      "name": "眼睛（睁开）",
+      "unlock": "达成真结局后获得"
+    },
+    {
+      "id": 123,
+      "name": "石榴",
+      "unlock": "后日谈第2天剧情中获得"
+    },
+    {
+      "id": 124,
+      "name": "桃子",
+      "unlock": "后日谈第2天剧情中获得"
+    },
+    {
+      "id": 125,
+      "name": "蓝莓",
+      "unlock": "后日谈第2天剧情中获得"
+    },
+    {
+      "id": 126,
+      "name": "菠萝",
+      "unlock": "后日谈第2天剧情中获得"
+    },
+    {
+      "id": 127,
+      "name": "辣椒",
+      "unlock": "后日谈第2天剧情中获得"
+    },
+    {
+      "id": 128,
+      "name": "树莓",
+      "unlock": "后日谈第2天剧情中获得"
+    },
+    {
+      "id": 129,
+      "name": "感叹号",
+      "unlock": "初始自带（游戏开始即拥有）"
+    },
+    {
+      "id": 130,
+      "name": "感叹问号",
+      "unlock": "初始自带（游戏开始即拥有）"
+    },
+    {
+      "id": 131,
+      "name": "得意",
+      "unlock": "初始自带（游戏开始即拥有）"
+    },
+    {
+      "id": 132,
+      "name": "手榴弹",
+      "unlock": "后日谈与D·Red的剧情中获得"
+    },
+    {
+      "id": 133,
+      "name": "召唤师的手5",
+      "unlock": "后日谈第2天剧情中获得"
+    }
+  ],
+  "gallery": [
+    {
+      "name": "kupya_kaisou",
+      "title": "库皮亚多艾露的过去",
+      "unlock": "周回第2天剧情中，看完库皮亚多艾露的过去"
+    },
+    {
+      "name": "JU",
+      "title": "朱艾莉萍克的过去",
+      "unlock": "与朱艾莉萍克连结"
+    },
+    {
+      "name": "fuga_kaisou",
+      "title": "风雅的过去",
+      "unlock": "与风雅连结"
+    },
+    {
+      "name": "Lamia",
+      "title": "拉倪亚的心理阴影",
+      "unlock": "与拉倪亚连结"
+    },
+    {
+      "name": "BBB_1",
+      "title": "BBB的心象",
+      "unlock": "进入真结局前夕 BBB的心象 剧情"
+    },
+    {
+      "name": "BBB_2",
+      "title": "忘记一切",
+      "unlock": "进入END 30"
+    },
+    {
+      "name": "DE",
+      "title": "前日谈",
+      "unlock": "主线第3天婚礼后邪眼（前日谈）中获得"
+    },
+    {
+      "name": "me",
+      "title": "德比伦的走马灯",
+      "unlock": "主线第3天走马灯剧情中获得"
+    },
+    {
+      "name": "kaisou",
+      "title": "德比伦的回忆",
+      "unlock": "真结局前夕德比伦的回忆剧情中获得"
+    },
+    {
+      "name": "end",
+      "title": "真结局",
+      "unlock": "达成真结局时获得"
+    },
+    {
+      "name": "BBB_3",
+      "title": "BBB的过去",
+      "unlock": "在后日谈中连结BBB"
+    },
+    {
+      "name": "NA",
+      "title": "纳扎尔的心象",
+      "unlock": "在后日谈中连结纳扎尔"
+    },
+    {
+      "name": "yume",
+      "title": "沉溺梦境的召唤师",
+      "unlock": "后日谈第1天晚解锁"
+    },
+    {
+      "name": "ma",
+      "title": "玛喵的过去1",
+      "unlock": "在后日谈中连结玛喵"
+    },
+    {
+      "name": "D",
+      "title": "堕天使路西法",
+      "unlock": "在后日谈中连结哈德斯塔"
+    },
+    {
+      "name": "pa",
+      "title": "睡衣派对",
+      "unlock": "后日谈第2天晚解锁"
+    },
+    {
+      "name": "geki",
+      "title": "库皮哒呀小剧场SP",
+      "unlock": "解锁并观看番外「库皮哒呀小剧场SP」后获得"
+    },
+    {
+      "name": "debi",
+      "title": "德比伦的梦",
+      "unlock": "解锁并观看番外「【那个时候……】德比伦的梦」后获得"
+    },
+    {
+      "name": "NISU",
+      "title": "于堕乐园中……",
+      "unlock": "解锁并观看番外「【过去篇】于堕乐园中……」后获得"
+    },
+    {
+      "name": "amo",
+      "title": "阿蒙与路西",
+      "unlock": "解锁并观看番外「【那个时候……】阿蒙与路西」后获得"
+    },
+    {
+      "name": "mane",
+      "title": "玛喵的过去2",
+      "unlock": "解锁并观看番外「【过去篇】玛喵的过去」后获得"
+    },
+    {
+      "name": "DR",
+      "title": "D·Red的回归",
+      "unlock": "解锁并观看番外「【那个时候……】D·Red的回归」后获得"
+    },
+    {
+      "name": "BBB",
+      "title": "布布的邀约",
+      "unlock": "解锁并观看番外「【过去篇】布布的邀约」后获得"
+    }
+  ],
+  "ngScene": [
+    {
+      "name": "geki",
+      "title": "库皮哒呀小剧场SP",
+      "unlock": "观看全部36个结局花絮小剧场后解锁"
+    },
+    {
+      "name": "yume_kupya",
+      "title": "【那个时候……】库皮亚多艾露的梦（？）",
+      "unlock": "达成全部45个结局后解锁"
+    },
+    {
+      "name": "yume_debi",
+      "title": "【那个时候……】德比伦的梦",
+      "unlock": "集齐全部50名角色介绍后解锁"
+    },
+    {
+      "name": "neodebi",
+      "title": "【NG场景】敏感度超绝……！？",
+      "unlock": "累计魔力达到6666%后解锁"
+    },
+    {
+      "name": "koumori",
+      "title": "【后日谈】礼物",
+      "unlock": "通关真结局后解锁"
+    },
+    {
+      "name": "BBB",
+      "title": "【过去篇】于堕乐园中……",
+      "unlock": "通关后日谈后解锁"
+    },
+    {
+      "name": "amo",
+      "title": "【那个时候……】阿蒙与路西",
+      "unlock": "通关后日谈后解锁"
+    },
+    {
+      "name": "naza",
+      "title": "【那个时候……】德比与利维",
+      "unlock": "通关后日谈后解锁"
+    },
+    {
+      "name": "mane",
+      "title": "【过去篇】玛喵的过去",
+      "unlock": "通关后日谈后解锁"
+    },
+    {
+      "name": "DR",
+      "title": "【那个时候……】D·Red的回归",
+      "unlock": "通关后日谈后解锁"
+    },
+    {
+      "name": "hade",
+      "title": "【NG场景】等不及了……",
+      "unlock": "通关后日谈后解锁"
+    },
+    {
+      "name": "debi",
+      "title": "【过去篇】布布的邀约",
+      "unlock": "通关后日谈后解锁"
+    },
+    {
+      "name": "extra",
+      "title": "平平淡淡的日常",
+      "unlock": "通关后日谈后自动解锁"
+    }
+  ],
+  "collectedCharacters": [
+    {
+      "name": "リリカ",
+      "displayName": "莉莉卡",
+      "category": "beast",
+      "unlock": "与莉莉卡完成连结后收录"
+    },
+    {
+      "name": "ペイン",
+      "displayName": "佩恩",
+      "category": "beast",
+      "unlock": "与佩恩完成连结后收录"
+    },
+    {
+      "name": "ティング",
+      "displayName": "廷格",
+      "category": "beast",
+      "unlock": "与廷格完成连结后收录"
+    },
+    {
+      "name": "ジェクト",
+      "displayName": "杰科特",
+      "category": "beast",
+      "unlock": "与杰科特完成连结后收录"
+    },
+    {
+      "name": "アリス",
+      "displayName": "爱丽丝",
+      "category": "beast",
+      "unlock": "与爱丽丝完成连结后收录"
+    },
+    {
+      "name": "コハク",
+      "displayName": "狐白",
+      "category": "beast",
+      "unlock": "与狐白完成连结后收录"
+    },
+    {
+      "name": "アルマース",
+      "displayName": "阿尔玛斯",
+      "category": "beast",
+      "unlock": "与阿尔玛斯完成连结后收录"
+    },
+    {
+      "name": "ライ",
+      "displayName": "雷伊",
+      "category": "beast",
+      "unlock": "与雷伊完成连结后收录"
+    },
+    {
+      "name": "ラピス",
+      "displayName": "拉匹斯",
+      "category": "beast",
+      "unlock": "与拉匹斯完成连结后收录"
+    },
+    {
+      "name": "サフィール",
+      "displayName": "萨菲尔",
+      "category": "beast",
+      "unlock": "与萨菲尔完成连结后收录"
+    },
+    {
+      "name": "マルス",
+      "displayName": "玛尔斯",
+      "category": "beast",
+      "unlock": "与玛尔斯完成连结后收录"
+    },
+    {
+      "name": "ネゼル",
+      "displayName": "奈泽尔",
+      "category": "beast",
+      "unlock": "与奈泽尔完成连结后收录"
+    },
+    {
+      "name": "ルナ",
+      "displayName": "露娜",
+      "category": "beast",
+      "unlock": "与露娜完成连结后收录"
+    },
+    {
+      "name": "フウガ",
+      "displayName": "风雅",
+      "category": "beast",
+      "unlock": "与风雅完成连结后收录"
+    },
+    {
+      "name": "チェシカ",
+      "displayName": "柴西卡",
+      "category": "beast",
+      "unlock": "与柴西卡完成连结后收录"
+    },
+    {
+      "name": "マキ",
+      "displayName": "玛奇",
+      "category": "beast",
+      "unlock": "与玛奇完成连结后收录"
+    },
+    {
+      "name": "ミーティア",
+      "displayName": "咪蒂尔",
+      "category": "beast",
+      "unlock": "与咪蒂尔完成连结后收录"
+    },
+    {
+      "name": "コニー",
+      "displayName": "柯妮",
+      "category": "beast",
+      "unlock": "与柯妮完成连结后收录"
+    },
+    {
+      "name": "エメロード",
+      "displayName": "艾美洛德",
+      "category": "beast",
+      "unlock": "与艾美洛德完成连结后收录"
+    },
+    {
+      "name": "アレン",
+      "displayName": "艾伦",
+      "category": "beast",
+      "unlock": "与艾伦完成连结后收录"
+    },
+    {
+      "name": "ミンティ",
+      "displayName": "薄荷",
+      "category": "beast",
+      "unlock": "与薄荷完成连结后收录"
+    },
+    {
+      "name": "ガク",
+      "displayName": "嘎库",
+      "category": "beast",
+      "unlock": "与嘎库完成连结后收录"
+    },
+    {
+      "name": "パンプティ",
+      "displayName": "潘普提",
+      "category": "beast",
+      "unlock": "与潘普提完成连结后收录"
+    },
+    {
+      "name": "ルビー",
+      "displayName": "鲁比",
+      "category": "beast",
+      "unlock": "与鲁比完成连结后收录"
+    },
+    {
+      "name": "ジュエリーピンク",
+      "displayName": "朱艾莉萍克",
+      "category": "beast",
+      "unlock": "与朱艾莉萍克完成连结后收录"
+    },
+    {
+      "name": "ガウルォス",
+      "displayName": "加乌洛斯",
+      "category": "beast",
+      "unlock": "与加乌洛斯完成连结后收录"
+    },
+    {
+      "name": "ラミア",
+      "displayName": "拉倪亚",
+      "category": "beast",
+      "unlock": "与拉倪亚完成连结后收录"
+    },
+    {
+      "name": "ピーター",
+      "displayName": "彼得",
+      "category": "beast",
+      "unlock": "彼得路线剧情中自动收录"
+    },
+    {
+      "name": "クピャドエル",
+      "displayName": "库皮亚多艾露",
+      "category": "fairy",
+      "unlock": "周回第0天剧情中自动收录"
+    },
+    {
+      "name": "でかクピャ",
+      "displayName": "大库皮亚",
+      "category": "fairy",
+      "unlock": "周回第2天剧情中自动收录"
+    },
+    {
+      "name": "シルフィ",
+      "displayName": "西尔菲",
+      "category": "fairy",
+      "unlock": "与风雅连结中自动收录"
+    },
+    {
+      "name": "ベルベル",
+      "displayName": "铃铃",
+      "category": "fairy",
+      "unlock": "彼得路线剧情中自动收录"
+    },
+    {
+      "name": "ムゥムゥ",
+      "displayName": "穆穆",
+      "category": "fairy",
+      "unlock": "与穆穆完成连结后收录"
+    },
+    {
+      "name": "ミカエル",
+      "displayName": "米迦勒",
+      "category": "fairy",
+      "unlock": "四周目第3天剧情中自动收录"
+    },
+    {
+      "name": "BBB",
+      "displayName": "BBB",
+      "category": "demon",
+      "unlock": "与BBB完成连结后收录"
+    },
+    {
+      "name": "あもあも",
+      "displayName": "阿莫阿莫",
+      "category": "demon",
+      "unlock": "在后日谈与阿莫阿莫连结（正常线不收录）"
+    },
+    {
+      "name": "ナザール",
+      "displayName": "纳扎尔",
+      "category": "demon",
+      "unlock": "与纳扎尔完成连结后收录"
+    },
+    {
+      "name": "マネコ",
+      "displayName": "玛喵",
+      "category": "demon",
+      "unlock": "与玛喵完成连结后收录"
+    },
+    {
+      "name": "D・Red",
+      "displayName": "D·Red",
+      "category": "demon",
+      "unlock": "与D·Red完成连结后收录"
+    },
+    {
+      "name": "ハーデスター",
+      "displayName": "哈德斯塔",
+      "category": "demon",
+      "unlock": "与哈德斯塔完成连结后收录"
+    },
+    {
+      "name": "クピデル",
+      "displayName": "库皮德露",
+      "category": "demon",
+      "unlock": "周回第3天剧情中自动收录"
+    },
+    {
+      "name": "ココヨ",
+      "displayName": "可可鱼",
+      "category": "demon",
+      "unlock": "番外「礼物」剧情中自动收录"
+    },
+    {
+      "name": "ザッス",
+      "displayName": "杂斯",
+      "category": "demon",
+      "unlock": "番外「礼物」剧情中自动收录"
+    },
+    {
+      "name": "  ",
+      "displayName": "  ",
+      "category": "debirun",
+      "unlock": "进入END27时收录"
+    },
+    {
+      "name": "ザコでび",
+      "displayName": "杂鱼德比伦",
+      "category": "debirun",
+      "unlock": "召唤场景中自报姓名时说出德比伦的真名（通往结局 END2 的流程）"
+    },
+    {
+      "name": "でびるん",
+      "displayName": "德比伦",
+      "category": "debirun",
+      "unlock": "召唤场景中为德比伦选择暂用名「德比伦」"
+    },
+    {
+      "name": "デカでび",
+      "displayName": "大德比伦",
+      "category": "debirun",
+      "unlock": "主线第2天剧情中自动收录"
+    },
+    {
+      "name": "ネオでびるん",
+      "displayName": "NEO德比伦",
+      "category": "debirun",
+      "unlock": "主线第3天剧情中自动收录"
+    },
+    {
+      "name": "べるるん",
+      "displayName": "花嫁伦",
+      "category": "debirun",
+      "unlock": "主线第3天婚礼剧情中自动收录"
+    },
+    {
+      "name": "めだま",
+      "displayName": "眼珠",
+      "category": "debirun",
+      "unlock": "进入END 28自动收录"
+    }
+  ],
+  "collectedEndings": [
+    {
+      "id": 1,
+      "title": "Game Over速通",
+      "category": "normal",
+      "unlock": "拒绝与德比伦缔结契约"
+    },
+    {
+      "id": 2,
+      "title": "怠惰恶魔之名",
+      "category": "normal",
+      "unlock": "召唤师自报姓名时，说出德比伦的真名"
+    },
+    {
+      "id": 3,
+      "title": "角很敏感……♥",
+      "category": "normal",
+      "unlock": "不停地摸德比伦的角"
+    },
+    {
+      "id": 4,
+      "title": "晚安，德比伦",
+      "category": "normal",
+      "unlock": "对德比伦放置不管"
+    },
+    {
+      "id": 5,
+      "title": "爱丽丝的布娃娃",
+      "category": "normal",
+      "unlock": "将变成布娃娃的德比伦送给爱丽丝"
+    },
+    {
+      "id": 6,
+      "title": "搞砸了……",
+      "category": "normal",
+      "unlock": "性别是雌性的状态下，和阿尔玛斯进行连结"
+    },
+    {
+      "id": 7,
+      "title": "穷途末路雷",
+      "category": "normal",
+      "unlock": "拿刀威胁雷伊"
+    },
+    {
+      "id": 8,
+      "title": "俄式幽默",
+      "category": "normal",
+      "unlock": "不听拉匹斯的话"
+    },
+    {
+      "id": 9,
+      "title": "魔力不足……",
+      "category": "normal",
+      "unlock": "召唤完3名角色之后，收集到的魔力未达到100％"
+    },
+    {
+      "id": 10,
+      "title": "天使的出气筒",
+      "category": "normal",
+      "unlock": "让库皮亚多艾露抓住德比伦"
+    },
+    {
+      "id": 11,
+      "title": "人为操控的幸福",
+      "category": "normal",
+      "unlock": "库皮亚多艾露邀请合作时予以拒绝"
+    },
+    {
+      "id": 12,
+      "title": "无法修复",
+      "category": "normal",
+      "unlock": "受伤后没有足够的MP修复"
+    },
+    {
+      "id": 13,
+      "title": "角给你拔喽★",
+      "category": "normal",
+      "unlock": "被柴西卡拔掉了角"
+    },
+    {
+      "id": 14,
+      "title": "天使的救赎",
+      "category": "normal",
+      "unlock": "纠缠不休地触摸库皮亚多艾露"
+    },
+    {
+      "id": 15,
+      "title": "厕里蹲恶魔",
+      "category": "normal",
+      "unlock": "和德比伦吃宵夜时选择“大蒜加倍鲜香拉面”"
+    },
+    {
+      "id": 16,
+      "title": "回归魔界",
+      "category": "normal",
+      "unlock": "非第0天召唤完3名角色之后，收集到的魔力为0%\n或第3天连结朱艾莉萍克前一个角色获得3个浑浊情感灵气，并在第3回合选择点头"
+    },
+    {
+      "id": 17,
+      "title": "法网恢恢",
+      "category": "normal",
+      "unlock": "协助柯妮"
+    },
+    {
+      "id": 18,
+      "title": "坑队友玩家",
+      "category": "normal",
+      "unlock": "让艾伦发怒两次"
+    },
+    {
+      "id": 19,
+      "title": "超级不妙的薄荷",
+      "category": "normal",
+      "unlock": "舔催眠薄荷奶油"
+    },
+    {
+      "id": 20,
+      "title": "爆炸结局一级棒",
+      "category": "normal",
+      "unlock": "按下嘎库的自爆开关"
+    },
+    {
+      "id": 21,
+      "title": "眼球收藏家",
+      "category": "normal",
+      "unlock": "被穆穆夺走眼球"
+    },
+    {
+      "id": 22,
+      "title": "蝙蝠串烧",
+      "category": "normal",
+      "unlock": "惹怒了鲁比"
+    },
+    {
+      "id": 23,
+      "title": "Happy Ending♥",
+      "category": "normal",
+      "unlock": "败给了阿莫阿莫的诱惑"
+    },
+    {
+      "id": 24,
+      "title": "请勿嘲讽！",
+      "category": "normal",
+      "unlock": "不认真对待加乌洛斯的修行"
+    },
+    {
+      "id": 25,
+      "title": "怒火焚身",
+      "category": "normal",
+      "unlock": "被拉倪亚的业火焚烧"
+    },
+    {
+      "id": 26,
+      "title": "泉之英雄彼得",
+      "category": "normal",
+      "unlock": "呼唤德比伦的真名，协助彼得"
+    },
+    {
+      "id": 27,
+      "title": "NEO宇宙",
+      "category": "normal",
+      "unlock": "阻止NEO德比伦失败"
+    },
+    {
+      "id": 28,
+      "title": "深深的后悔",
+      "category": "normal",
+      "unlock": "阻止了NEO德比伦"
+    },
+    {
+      "id": 29,
+      "title": "幸福的婚姻并不存在",
+      "category": "normal",
+      "unlock": "呼唤德比伦的真名，命令他和自己结婚"
+    },
+    {
+      "id": 30,
+      "title": "忘记一切",
+      "category": "normal",
+      "unlock": "呼唤德比伦的真名，命令他和自己做朋友"
+    },
+    {
+      "id": 31,
+      "title": "青之除魔师",
+      "category": "secret",
+      "unlock": "初始周目召唤师自报姓名时，说出德比伦的真名"
+    },
+    {
+      "id": 32,
+      "title": "嘣★",
+      "category": "secret",
+      "unlock": "以扶他的状态与阿尔玛斯进行连结"
+    },
+    {
+      "id": 33,
+      "title": "业火的心理创伤",
+      "category": "secret",
+      "unlock": "试图成为拉倪亚的使魔"
+    },
+    {
+      "id": 34,
+      "title": "恶魔贝尔芬格",
+      "category": "secret",
+      "unlock": "德比伦杀死彼得"
+    },
+    {
+      "id": 35,
+      "title": "死掉了……",
+      "category": "secret",
+      "unlock": "将卡仕达派送给库皮亚多艾露"
+    },
+    {
+      "id": 36,
+      "title": "虚饰之天使",
+      "category": "secret",
+      "unlock": "忘记将卡仕达派送给库皮亚多艾露"
+    },
+    {
+      "id": 37,
+      "title": "幸福的婚姻♥",
+      "category": "secret",
+      "unlock": "获得戒指后，呼唤德比伦的真名，命令他和自己结婚"
+    },
+    {
+      "id": 38,
+      "title": "暴食模式，启动！",
+      "category": "secret",
+      "unlock": "给BBB吃炸鱼薯条"
+    },
+    {
+      "id": 39,
+      "title": "捆绑！魔界天使",
+      "category": "secret",
+      "unlock": "对库皮亚多艾露和阿莫阿莫坐视不管"
+    },
+    {
+      "id": 40,
+      "title": "嫉妒乃自掘坟墓",
+      "category": "secret",
+      "unlock": "向着纳扎尔举起镜子，遭受嫉妒邪视"
+    },
+    {
+      "id": 41,
+      "title": "穷鬼之家",
+      "category": "secret",
+      "unlock": "未能识破玛喵的模仿术"
+    },
+    {
+      "id": 42,
+      "title": "爆炸结局2",
+      "category": "secret",
+      "unlock": "对D·Red施展酒精魔法"
+    },
+    {
+      "id": 43,
+      "title": "死神的救赎",
+      "category": "secret",
+      "unlock": "召唤哈德斯塔"
+    },
+    {
+      "id": 44,
+      "title": "遣返魔界",
+      "category": "secret",
+      "unlock": "命令德比伦回家"
+    },
+    {
+      "id": 45,
+      "title": "搞定收工★",
+      "category": "secret",
+      "unlock": "完成恶魔连结行动"
+    }
+  ],
+  "omakes": [
+    {
+      "id": 1,
+      "name": "END1",
+      "endingTitle": "Game Over速通"
+    },
+    {
+      "id": 2,
+      "name": "END2",
+      "endingTitle": "怠惰恶魔之名"
+    },
+    {
+      "id": 3,
+      "name": "END3",
+      "endingTitle": "角很敏感……♥"
+    },
+    {
+      "id": 4,
+      "name": "END4",
+      "endingTitle": "晚安，德比伦"
+    },
+    {
+      "id": 5,
+      "name": "END5",
+      "endingTitle": "爱丽丝的布娃娃"
+    },
+    {
+      "id": 6,
+      "name": "END6",
+      "endingTitle": "搞砸了……"
+    },
+    {
+      "id": 7,
+      "name": "END7",
+      "endingTitle": "穷途末路雷"
+    },
+    {
+      "id": 8,
+      "name": "END8",
+      "endingTitle": "俄式幽默"
+    },
+    {
+      "id": 9,
+      "name": "END9",
+      "endingTitle": "魔力不足……"
+    },
+    {
+      "id": 10,
+      "name": "END10",
+      "endingTitle": "天使的出气筒"
+    },
+    {
+      "id": 11,
+      "name": "END11",
+      "endingTitle": "人为操控的幸福"
+    },
+    {
+      "id": 12,
+      "name": "END12",
+      "endingTitle": "无法修复"
+    },
+    {
+      "id": 13,
+      "name": "END13",
+      "endingTitle": "角给你拔喽★"
+    },
+    {
+      "id": 14,
+      "name": "END14",
+      "endingTitle": "天使的救赎"
+    },
+    {
+      "id": 15,
+      "name": "END15",
+      "endingTitle": "厕里蹲恶魔"
+    },
+    {
+      "id": 16,
+      "name": "END16",
+      "endingTitle": "回归魔界"
+    },
+    {
+      "id": 17,
+      "name": "END17",
+      "endingTitle": "法网恢恢"
+    },
+    {
+      "id": 18,
+      "name": "END18",
+      "endingTitle": "坑队友玩家"
+    },
+    {
+      "id": 19,
+      "name": "END19",
+      "endingTitle": "超级不妙的薄荷"
+    },
+    {
+      "id": 20,
+      "name": "END20",
+      "endingTitle": "爆炸结局一级棒"
+    },
+    {
+      "id": 21,
+      "name": "END21",
+      "endingTitle": "眼球收藏家"
+    },
+    {
+      "id": 22,
+      "name": "END22",
+      "endingTitle": "蝙蝠串烧"
+    },
+    {
+      "id": 23,
+      "name": "END23",
+      "endingTitle": "Happy Ending♥"
+    },
+    {
+      "id": 24,
+      "name": "END24",
+      "endingTitle": "请勿嘲讽！"
+    },
+    {
+      "id": 25,
+      "name": "END25",
+      "endingTitle": "怒火焚身"
+    },
+    {
+      "id": 26,
+      "name": "END26",
+      "endingTitle": "泉之英雄彼得"
+    },
+    {
+      "id": 31,
+      "name": "END31",
+      "endingTitle": "青之除魔师"
+    },
+    {
+      "id": 32,
+      "name": "END32",
+      "endingTitle": "嘣★"
+    },
+    {
+      "id": 33,
+      "name": "END33",
+      "endingTitle": "业火的心理创伤"
+    },
+    {
+      "id": 38,
+      "name": "END38",
+      "endingTitle": "暴食模式，启动！"
+    },
+    {
+      "id": 39,
+      "name": "END39",
+      "endingTitle": "捆绑！魔界天使"
+    },
+    {
+      "id": 40,
+      "name": "END40",
+      "endingTitle": "嫉妒乃自掘坟墓"
+    },
+    {
+      "id": 41,
+      "name": "END41",
+      "endingTitle": "穷鬼之家"
+    },
+    {
+      "id": 42,
+      "name": "END42",
+      "endingTitle": "爆炸结局2"
+    },
+    {
+      "id": 43,
+      "name": "END43",
+      "endingTitle": "死神的救赎"
+    },
+    {
+      "id": 44,
+      "name": "END44",
+      "endingTitle": "遣返魔界"
+    }
+  ]
+}

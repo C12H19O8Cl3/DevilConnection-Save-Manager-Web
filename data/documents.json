@@ -1,0 +1,14 @@
+[
+  {
+    "name": "使用手册",
+    "path": "./documents/usage.md"
+  },
+  {
+    "name": "存档机制说明",
+    "path": "./documents/save-mechanism.md"
+  },
+  {
+    "name": "周目循环机制",
+    "path": "./documents/loop-mechanism.md"
+  }
+]

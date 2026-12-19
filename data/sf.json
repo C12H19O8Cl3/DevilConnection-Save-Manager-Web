@@ -1,0 +1,931 @@
+{
+  "kill": {
+    "order": 1,
+    "type": "number-switch",
+    "description": "是否处于狂信徒线",
+    "count": 114,
+    "riskLevel": "critical",
+    "detailedDescription": "<p>是否处于狂信徒线。</p>\n<p>若为<code>是</code>，则此时新开存档或游玩已有主线存档<strong>都会进入狂信线状态</strong>，容易导致<strong>存档损坏</strong>甚至<strong>彻底删档</strong>，请务必谨慎。</p>\n",
+    "detailedDescriptionMarkdown": "是否处于狂信徒线。\n\n若为`是`，则此时新开存档或游玩已有主线存档**都会进入狂信线状态**，容易导致**存档损坏**甚至**彻底删档**，请务必谨慎。",
+    "category": "kill",
+    "scope": "permanent",
+    "tags": [
+      "purpose:fix-save",
+      "content:kill"
+    ]
+  },
+  "killed": {
+    "order": 2,
+    "type": "number",
+    "description": "狂信徒线完成次数",
+    "count": 4,
+    "riskLevel": "high",
+    "detailedDescription": "<p>狂信徒线完成次数。</p>\n<p>第3天连结拉倪亚（掐死德比伦结局）或彼得（捅死彼得结局）后与红NEO对话完成，该变量自动<code>+1</code>，同时游戏闪退。</p>\n",
+    "detailedDescriptionMarkdown": "狂信徒线完成次数。\n\n第3天连结拉倪亚（掐死德比伦结局）或彼得（捅死彼得结局）后与红NEO对话完成，该变量自动`+1`，同时游戏闪退。",
+    "category": "kill",
+    "scope": "permanent",
+    "tags": [
+      "purpose:unlock-fanatic",
+      "content:kill",
+      "state:counter"
+    ]
+  },
+  "killWarning": {
+    "order": 3,
+    "type": "number-switch",
+    "description": "是否触发过狂信徒警告",
+    "count": 4,
+    "riskLevel": "high",
+    "typeUncertain": true,
+    "detailedDescription": "<p>是否触发过狂信徒警告（在选择<code>杀害</code>之后读档，不进入狂信徒线）。</p>\n",
+    "detailedDescriptionMarkdown": "是否触发过狂信徒警告（在选择`杀害`之后读档，不进入狂信徒线）。",
+    "category": "kill",
+    "scope": "permanent",
+    "tags": [
+      "content:kill",
+      "state:triggered"
+    ]
+  },
+  "Lamia_noroi": {
+    "order": 4,
+    "type": "number-switch",
+    "description": "是否受过拉倪亚的诅咒",
+    "count": 12,
+    "riskLevel": "high",
+    "retentionFootnote": 1,
+    "detailedDescription": "<p>是否受过拉倪亚的诅咒。</p>\n<p>此变量除了作为<code>禁忌魔法</code>的解锁条件以外，还会影响部分台词和贴图，如召唤师会表现出“怕火”的特点。</p>\n",
+    "detailedDescriptionMarkdown": "是否受过拉倪亚的诅咒。\n\n此变量除了作为`禁忌魔法`的解锁条件以外，还会影响部分台词和贴图，如召唤师会表现出“怕火”的特点。",
+    "category": "kill",
+    "scope": "permanent",
+    "tags": [
+      "purpose:unlock-fanatic",
+      "content:fanatic",
+      "state:triggered"
+    ]
+  },
+  "trauma": {
+    "order": 5,
+    "type": "number-switch",
+    "description": "创伤标记，与END33/34 + NEO>=5组合判定解锁禁忌魔法",
+    "count": 2,
+    "riskLevel": "high",
+    "detailedDescription": "<p>是否在连结加乌洛斯时对自己使用过“创伤魔法”。</p>\n<p>判断<code>禁忌魔法</code>解锁的条件之一。</p>\n",
+    "detailedDescriptionMarkdown": "是否在连结加乌洛斯时对自己使用过“创伤魔法”。\n\n判断`禁忌魔法`解锁的条件之一。",
+    "category": "kill",
+    "scope": "permanent",
+    "tags": [
+      "purpose:unlock-fanatic",
+      "content:fanatic",
+      "state:triggered"
+    ]
+  },
+  "collectedCharacters": {
+    "order": 6,
+    "type": "array",
+    "description": "收藏室已收集角色列表",
+    "count": 14,
+    "riskLevel": "high",
+    "detailedDescription": "<p>已收集的角色列表。</p>\n<p>与<code>characters</code>区别在于回到最初的轮回时不会重置。</p>\n",
+    "detailedDescriptionMarkdown": "已收集的角色列表。\n\n与`characters`区别在于回到最初的轮回时不会重置。",
+    "category": "collection",
+    "scope": "permanent",
+    "tags": [
+      "purpose:complete-collection",
+      "content:character"
+    ]
+  },
+  "characters": {
+    "order": 7,
+    "type": "array",
+    "description": "本次通关已解锁角色列表",
+    "count": 0,
+    "riskLevel": "high",
+    "detailedDescription": "<p>本次通关过程中已收集的角色列表。</p>\n<p>与<code>collectedCharacters</code>区别在于回到最初的轮回时会重置。</p>\n",
+    "detailedDescriptionMarkdown": "本次通关过程中已收集的角色列表。\n\n与`collectedCharacters`区别在于回到最初的轮回时会重置。",
+    "category": "collection",
+    "scope": "run",
+    "tags": [
+      "content:character"
+    ]
+  },
+  "allCharactersOpen": {
+    "order": 8,
+    "type": "number-switch",
+    "description": "是否解锁了所有角色图鉴",
+    "count": 6,
+    "riskLevel": "medium",
+    "detailedDescription": "<p>是否解锁了所有角色图鉴。</p>\n<p>该变量往往由其他变量推导而覆盖，不建议修改。</p>\n",
+    "detailedDescriptionMarkdown": "是否解锁了所有角色图鉴。\n\n该变量往往由其他变量推导而覆盖，不建议修改。",
+    "category": "collection",
+    "scope": "run",
+    "tags": [
+      "content:character"
+    ]
+  },
+  "collectedEndings": {
+    "order": 9,
+    "type": "array",
+    "description": "收藏室已收集结局列表",
+    "count": 17,
+    "riskLevel": "medium",
+    "detailedDescription": "<p>收藏室已收集结局列表。</p>\n",
+    "detailedDescriptionMarkdown": "收藏室已收集结局列表。",
+    "category": "collection",
+    "scope": "permanent",
+    "tags": [
+      "purpose:complete-collection",
+      "content:ending"
+    ]
+  },
+  "endings": {
+    "order": 10,
+    "type": "array",
+    "description": "已收集结局列表",
+    "count": 11,
+    "riskLevel": "critical",
+    "detailedDescription": "<p>已收集的结局编号列表，包括隐藏结局。</p>\n<p>与<code>collectedEndings</code>的区别在于回到最初的轮回时不会重置。</p>\n",
+    "detailedDescriptionMarkdown": "已收集的结局编号列表，包括隐藏结局。\n\n与`collectedEndings`的区别在于回到最初的轮回时不会重置。",
+    "category": "collection",
+    "scope": "run",
+    "tags": [
+      "content:ending"
+    ]
+  },
+  "secretEndOpen": {
+    "order": 11,
+    "type": "number-switch",
+    "description": "是否解锁隐藏结局图鉴",
+    "count": 5,
+    "riskLevel": "medium",
+    "detailedDescription": "<p>是否解锁隐藏结局图鉴。</p>\n",
+    "detailedDescriptionMarkdown": "是否解锁隐藏结局图鉴。",
+    "category": "collection",
+    "scope": "permanent",
+    "tags": [
+      "purpose:unlock-ending",
+      "content:ending",
+      "state:triggered"
+    ]
+  },
+  "mpImage": {
+    "order": 12,
+    "type": "number",
+    "description": "在图鉴【统计】页面显示德比伦图像的编号",
+    "count": 11,
+    "riskLevel": "medium",
+    "detailedDescription": "<p>在图鉴【统计】页面显示德比伦图像的编号。</p>\n",
+    "detailedDescriptionMarkdown": "在图鉴【统计】页面显示德比伦图像的编号。",
+    "category": "collection",
+    "scope": "temp",
+    "tags": [
+      "content:character"
+    ]
+  },
+  "totalLoopCount": {
+    "order": 13,
+    "type": "number",
+    "description": "已重置周回数",
+    "count": 4,
+    "riskLevel": "medium",
+    "retentionFootnote": 2,
+    "detailedDescription": "<p>语义和实际用途不符——此变量表示因为<code>回到最初的轮回</code>而<b>“丢失”</b>的周回次数。</p>\n<p>在每次回到最初的轮回时，此变量会加上<code>loopCount</code>，同时<code>loopCount</code>被设为<code>0</code>。在图鉴中显示的“周回数”实际上等于<code>loopCount + totalLoopCount</code>，补足因为回到最初的轮回而丢失的循环次数。</p>\n<p>详情可见【文档】页面。</p>\n",
+    "detailedDescriptionMarkdown": "语义和实际用途不符——此变量表示因为`回到最初的轮回`而<b>“丢失”</b>的周回次数。\n\n在每次回到最初的轮回时，此变量会加上`loopCount`，同时`loopCount`被设为`0`。在图鉴中显示的“周回数”实际上等于`loopCount + totalLoopCount`，补足因为回到最初的轮回而丢失的循环次数。\n\n详情可见【文档】页面。",
+    "category": "collection",
+    "scope": "permanent",
+    "tags": [
+      "content:loop"
+    ]
+  },
+  "sticker": {
+    "order": 14,
+    "type": "array",
+    "description": "已获得贴纸编号列表",
+    "count": 11,
+    "riskLevel": "high",
+    "detailedDescription": "<p>已解锁贴纸编号数组；贴纸编辑界面以此决定可用贴纸。</p>\n",
+    "detailedDescriptionMarkdown": "已解锁贴纸编号数组；贴纸编辑界面以此决定可用贴纸。",
+    "category": "collection",
+    "scope": "permanent",
+    "tags": [
+      "purpose:complete-collection",
+      "content:sticker"
+    ]
+  },
+  "stickerCount": {
+    "order": 15,
+    "type": "number",
+    "description": "贴纸计数（缓存值，可由 sticker.length 推导）",
+    "count": 4,
+    "riskLevel": "high",
+    "detailedDescription": "<p>贴纸编辑时的临时数量或记录；贴纸数量通常可由 sticker 数组推导。</p>\n<p>该变量往往由其他变量推导而覆盖，不建议修改。</p>\n",
+    "detailedDescriptionMarkdown": "贴纸编辑时的临时数量或记录；贴纸数量通常可由 sticker 数组推导。\n\n该变量往往由其他变量推导而覆盖，不建议修改。",
+    "category": "collection",
+    "scope": "temp",
+    "tags": [
+      "content:sticker",
+      "state:counter"
+    ]
+  },
+  "wholeTotalMP": {
+    "order": 16,
+    "type": "number",
+    "description": "图鉴中的MP总收集量",
+    "count": 23,
+    "riskLevel": "medium",
+    "detailedDescription": "<p>跨周目累计收集到的 MP 总量；用于成就、回收量统计和收藏室进度。</p>\n",
+    "detailedDescriptionMarkdown": "跨周目累计收集到的 MP 总量；用于成就、回收量统计和收藏室进度。",
+    "category": "collection",
+    "scope": "permanent",
+    "tags": [
+      "purpose:complete-collection",
+      "state:counter"
+    ]
+  },
+  "judgeCounts": {
+    "order": 17,
+    "type": "object",
+    "description": "图鉴中三种判定的次数",
+    "count": 5,
+    "riskLevel": "high",
+    "detailedDescription": "<p>邪眼/魔眼判定累计，记录<code>bad</code>、<code>good</code>、<code>perfect</code>的次数。</p>\n<p><del style=\"color:grey;\">你搁这玩音游呢？</del></p>\n",
+    "detailedDescriptionMarkdown": "邪眼/魔眼判定累计，记录`bad`、`good`、`perfect`的次数。\n\n<del style=\"color:grey;\">你搁这玩音游呢？</del>",
+    "category": "collection",
+    "scope": "permanent",
+    "tags": [
+      "state:counter"
+    ]
+  },
+  "gallery": {
+    "order": 18,
+    "type": "array",
+    "description": "已收集的画廊项目列表",
+    "count": 8,
+    "riskLevel": "high",
+    "detailedDescription": "<p>已收集的画廊项目列表。</p>\n",
+    "detailedDescriptionMarkdown": "已收集的画廊项目列表。",
+    "category": "collection",
+    "scope": "permanent",
+    "tags": [
+      "purpose:complete-collection",
+      "content:gallery"
+    ]
+  },
+  "ngScene": {
+    "order": 19,
+    "type": "array",
+    "description": "已收集的番外项目列表",
+    "count": 8,
+    "riskLevel": "high",
+    "detailedDescription": "<p>已收集的番外项目列表。</p>\n<p>小知识：一周年更新之后，如果已经观看过<code>debi</code>（布布的邀约），则游戏会自动将项目<code>extra</code>（平平淡淡的日常）加入该变量。但游戏并未在启动时检测该项目是否已经存在，因此更新之后反复启动游戏，这个列表就会一直涨。</p>\n<p>未核实最新版本是否修复。</p>\n",
+    "detailedDescriptionMarkdown": "已收集的番外项目列表。\n\n小知识：一周年更新之后，如果已经观看过`debi`（布布的邀约），则游戏会自动将项目`extra`（平平淡淡的日常）加入该变量。但游戏并未在启动时检测该项目是否已经存在，因此更新之后反复启动游戏，这个列表就会一直涨。\n\n未核实最新版本是否修复。",
+    "category": "collection",
+    "scope": "permanent",
+    "tags": [
+      "purpose:complete-collection",
+      "content:omake"
+    ]
+  },
+  "omakes": {
+    "order": 20,
+    "type": "array",
+    "description": "已观看的小剧场列表",
+    "count": 16,
+    "riskLevel": "high",
+    "detailedDescription": "<p>已观看的小剧场列表。</p>\n",
+    "detailedDescriptionMarkdown": "已观看的小剧场列表。",
+    "category": "collection",
+    "scope": "permanent",
+    "tags": [
+      "purpose:complete-collection",
+      "content:omake"
+    ]
+  },
+  "albumEnable": {
+    "order": 21,
+    "type": "number-switch",
+    "description": "是否解锁了相册",
+    "count": 5,
+    "riskLevel": "medium",
+    "detailedDescription": "<p>是否解锁了相册。</p>\n",
+    "detailedDescriptionMarkdown": "是否解锁了相册。",
+    "category": "collection",
+    "scope": "permanent",
+    "tags": [
+      "purpose:complete-collection",
+      "content:album",
+      "state:triggered"
+    ]
+  },
+  "albumPageNo": {
+    "order": 22,
+    "type": "number",
+    "description": "当前相册页码",
+    "count": 7,
+    "riskLevel": "medium",
+    "detailedDescription": "<p>当前相册页码。</p>\n",
+    "detailedDescriptionMarkdown": "当前相册页码。",
+    "category": "collection",
+    "scope": "temp",
+    "tags": [
+      "content:album"
+    ]
+  },
+  "loopCount": {
+    "order": 23,
+    "type": "number",
+    "description": "当前游戏周回次数",
+    "count": 9,
+    "riskLevel": "high",
+    "detailedDescription": "<p>记录本次通关已经历的周回次数，第一周目时为<code>0</code>，第二周目时为<code>1</code>，以此类推。</p>\n<p>初始为<code>0</code>，每次“回到最初的轮回”时会重置为<code>0</code>。周目结束时，和当前存档的周回次数（<code>f.currentLoop</code>）取最大值，作为新周目的周回次数。</p>\n<p>需要了解更多信息可以查看页面的【文档】板块。</p>\n",
+    "detailedDescriptionMarkdown": "记录本次通关已经历的周回次数，第一周目时为`0`，第二周目时为`1`，以此类推。\n\n初始为`0`，每次“回到最初的轮回”时会重置为`0`。周目结束时，和当前存档的周回次数（`f.currentLoop`）取最大值，作为新周目的周回次数。\n\n需要了解更多信息可以查看页面的【文档】板块。",
+    "category": "loop",
+    "scope": "run",
+    "tags": [
+      "content:loop"
+    ]
+  },
+  "loopRecord": {
+    "order": 24,
+    "type": "number",
+    "description": "本次通关已经历循环次数",
+    "count": 9,
+    "riskLevel": "medium",
+    "detailedDescription": "<p>在通关后NEO的结语处使用的临时变量，用于记录本次通关已经历循环次数。</p>\n",
+    "detailedDescriptionMarkdown": "在通关后NEO的结语处使用的临时变量，用于记录本次通关已经历循环次数。",
+    "category": "loop",
+    "scope": "temp",
+    "tags": [
+      "content:loop"
+    ]
+  },
+  "resetToLoop1": {
+    "order": 25,
+    "type": "number-switch",
+    "description": "是否通过设置页面【返回一周目】回到一周目",
+    "count": 1,
+    "riskLevel": "medium",
+    "detailedDescription": "<p>是否通过设置页面【回到最初的轮回】回到一周目。</p>\n",
+    "detailedDescriptionMarkdown": "是否通过设置页面【回到最初的轮回】回到一周目。",
+    "category": "loop",
+    "tags": [
+      "purpose:reset-progress",
+      "content:loop"
+    ]
+  },
+  "trueCount": {
+    "order": 26,
+    "type": "number",
+    "description": "达成真结局次数",
+    "count": 12,
+    "riskLevel": "medium",
+    "detailedDescription": "<p>到达真结局的累积次数。</p>\n",
+    "detailedDescriptionMarkdown": "到达真结局的累积次数。",
+    "category": "loop",
+    "scope": "permanent",
+    "tags": [
+      "purpose:unlock-ending",
+      "content:ending",
+      "state:counter"
+    ]
+  },
+  "NEO": {
+    "order": 27,
+    "type": "number",
+    "description": "NEO值",
+    "count": 20,
+    "riskLevel": "high",
+    "detailedDescription": "<p>即机制研究社区常说的<code>NEO</code>值，与达成END 27次数、是否达成真结局等因素相关，<code>NEO &gt;= 8</code>是解锁<code>禁忌魔法</code>的条件之一</p>\n",
+    "detailedDescriptionMarkdown": "即机制研究社区常说的`NEO`值，与达成END 27次数、是否达成真结局等因素相关，`NEO >= 8`是解锁`禁忌魔法`的条件之一",
+    "category": "loop",
+    "scope": "permanent",
+    "tags": [
+      "purpose:unlock-fanatic",
+      "content:neovalue",
+      "state:counter"
+    ]
+  },
+  "timerStart": {
+    "order": 28,
+    "type": "number",
+    "description": "返回一周目重新开始时的时间",
+    "count": 5,
+    "riskLevel": "low",
+    "detailedDescription": "<p>返回一周目重新开始时的时间。</p>\n<p>用于通关时的速通计数。</p>\n",
+    "detailedDescriptionMarkdown": "返回一周目重新开始时的时间。\n\n用于通关时的速通计数。",
+    "category": "loop",
+    "scope": "temp",
+    "tags": [
+      "purpose:speedrun"
+    ]
+  },
+  "resetFromChapter4": {
+    "order": 29,
+    "type": "number-switch",
+    "description": "库皮亚堕天后自动回到Day3初始时留下的标记。",
+    "count": 3,
+    "riskLevel": "high",
+    "detailedDescription": "<p>库皮亚堕天后自动回到Day3初始时留下的标记。</p>\n",
+    "detailedDescriptionMarkdown": "库皮亚堕天后自动回到Day3初始时留下的标记。",
+    "category": "loop",
+    "scope": "permanent",
+    "tags": [
+      "purpose:reset-progress",
+      "content:loop",
+      "state:triggered"
+    ]
+  },
+  "gauru_neo": {
+    "order": 30,
+    "type": "number-switch",
+    "description": "连结加乌洛斯时触发过对话\"…同时内心也会滋生邪念…\"",
+    "count": 2,
+    "riskLevel": "low",
+    "detailedDescription": "<p>连结加乌洛斯时触发过对话&quot;…同时内心也会滋生邪念…&quot;。</p>\n",
+    "detailedDescriptionMarkdown": "连结加乌洛斯时触发过对话\"…同时内心也会滋生邪念…\"。",
+    "category": "plotFlag",
+    "scope": "permanent",
+    "tags": [
+      "content:fanatic",
+      "state:triggered"
+    ]
+  },
+  "kupya_daten": {
+    "order": 31,
+    "type": "number-switch",
+    "description": "库皮亚是否曾堕天",
+    "count": 3,
+    "riskLevel": "low",
+    "detailedDescription": "<p>库皮亚是否曾堕天。</p>\n",
+    "detailedDescriptionMarkdown": "库皮亚是否曾堕天。",
+    "category": "plotFlag",
+    "scope": "permanent",
+    "tags": [
+      "content:character",
+      "state:triggered"
+    ]
+  },
+  "END10": {
+    "order": 32,
+    "type": "number-switch",
+    "description": "是否解锁过END10",
+    "count": 3,
+    "riskLevel": "medium",
+    "detailedDescription": "<p>是否解锁过END10。</p>\n",
+    "detailedDescriptionMarkdown": "是否解锁过END10。",
+    "category": "plotFlag",
+    "scope": "permanent",
+    "tags": [
+      "content:ending",
+      "state:triggered"
+    ]
+  },
+  "epilogue": {
+    "order": 33,
+    "type": "number-switch",
+    "description": "是否通关过后日谈",
+    "count": 17,
+    "riskLevel": "medium",
+    "detailedDescription": "<p>是否通关过后日谈。</p>\n",
+    "detailedDescriptionMarkdown": "是否通关过后日谈。",
+    "category": "plotFlag",
+    "scope": "permanent",
+    "tags": [
+      "purpose:unlock-ending",
+      "content:ending",
+      "state:triggered"
+    ]
+  },
+  "NEO_neru": {
+    "order": 34,
+    "type": "number-switch",
+    "description": "是否在END27处放置等待过NEO",
+    "count": 2,
+    "riskLevel": "medium",
+    "detailedDescription": "<p>是否在END27处放置等待过NEO。</p>\n",
+    "detailedDescriptionMarkdown": "是否在END27处放置等待过NEO。",
+    "category": "plotFlag",
+    "scope": "permanent",
+    "tags": [
+      "content:neovalue",
+      "state:triggered"
+    ]
+  },
+  "ruby_end": {
+    "order": 35,
+    "type": "number-switch",
+    "description": "是否触发过END 22",
+    "count": 7,
+    "riskLevel": "medium",
+    "detailedDescription": "<p>是否触发过END 22。</p>\n",
+    "detailedDescriptionMarkdown": "是否触发过END 22。",
+    "category": "plotFlag",
+    "scope": "permanent",
+    "tags": [
+      "content:ending",
+      "state:counter"
+    ]
+  },
+  "desu": {
+    "order": 36,
+    "type": "number-switch",
+    "description": "是否在后日谈召唤过哈德斯塔",
+    "count": 2,
+    "riskLevel": "low",
+    "detailedDescription": "<p>是否在后日谈召唤过哈德斯塔。</p>\n",
+    "detailedDescriptionMarkdown": "是否在后日谈召唤过哈德斯塔。",
+    "category": "plotFlag",
+    "scope": "permanent",
+    "tags": [
+      "content:character",
+      "state:triggered"
+    ]
+  },
+  "hade": {
+    "order": 37,
+    "type": "number-switch",
+    "description": "是否在后日谈召唤过哈德斯塔",
+    "count": 2,
+    "riskLevel": "low",
+    "detailedDescription": "<p>是否在后日谈召唤过哈德斯塔。</p>\n",
+    "detailedDescriptionMarkdown": "是否在后日谈召唤过哈德斯塔。",
+    "category": "plotFlag",
+    "scope": "permanent",
+    "tags": [
+      "content:character",
+      "state:triggered"
+    ]
+  },
+  "END43": {
+    "order": 38,
+    "type": "number-switch",
+    "description": "是否观看了END 43的小剧场",
+    "count": 2,
+    "riskLevel": "medium",
+    "detailedDescription": "<p>是否观看了END 43的小剧场。</p>\n",
+    "detailedDescriptionMarkdown": "是否观看了END 43的小剧场。",
+    "category": "plotFlag",
+    "scope": "permanent",
+    "tags": [
+      "content:ending",
+      "content:omake",
+      "state:triggered"
+    ]
+  },
+  "trueEndAfterEpilogue": {
+    "order": 39,
+    "type": "number-switch",
+    "description": "是否在完成后日谈后再次通关真结局",
+    "count": 3,
+    "riskLevel": "medium",
+    "typeUncertain": true,
+    "detailedDescription": "<p>是否在完成后日谈后再次通关真结局。</p>\n",
+    "detailedDescriptionMarkdown": "是否在完成后日谈后再次通关真结局。",
+    "category": "plotFlag",
+    "scope": "permanent",
+    "tags": [
+      "purpose:unlock-ending",
+      "content:ending",
+      "state:triggered"
+    ]
+  },
+  "loadAutoSaveTutorial": {
+    "order": 40,
+    "type": "number-switch",
+    "description": "是否加载自动保存教程",
+    "count": 2,
+    "riskLevel": "medium",
+    "detailedDescription": "<p>是否加载自动保存教程。</p>\n",
+    "detailedDescriptionMarkdown": "是否加载自动保存教程。",
+    "category": "plotFlag",
+    "scope": "permanent",
+    "tags": [
+      "purpose:skip-content",
+      "content:tutorial",
+      "state:triggered"
+    ]
+  },
+  "showAutoSaveTutorial": {
+    "order": 41,
+    "type": "number-switch",
+    "description": "是否显示自动保存教程",
+    "count": 1,
+    "riskLevel": "medium",
+    "detailedDescription": "<p>是否显示自动保存教程。</p>\n",
+    "detailedDescriptionMarkdown": "是否显示自动保存教程。",
+    "category": "plotFlag",
+    "scope": "temp",
+    "tags": [
+      "purpose:skip-content",
+      "content:tutorial",
+      "state:triggered"
+    ]
+  },
+  "epilogueName": {
+    "order": 42,
+    "type": "number",
+    "description": "[?] 用途未知",
+    "count": 4,
+    "riskLevel": "low",
+    "detailedDescription": "",
+    "detailedDescriptionMarkdown": "",
+    "category": "plotFlag",
+    "scope": "permanent",
+    "tags": [
+      "content:ending"
+    ]
+  },
+  "loopRecorded": {
+    "order": 43,
+    "type": "boolean",
+    "description": "真结局界面NEO结语使用的临时变量",
+    "count": 2,
+    "riskLevel": "medium",
+    "detailedDescription": "<p>真结局界面NEO结语使用的临时变量。</p>\n",
+    "detailedDescriptionMarkdown": "真结局界面NEO结语使用的临时变量。",
+    "category": "plotFlag",
+    "scope": "permanent",
+    "tags": [
+      "content:ending",
+      "state:triggered"
+    ]
+  },
+  "_system_config_movie_volume": {
+    "order": 44,
+    "type": "number",
+    "description": "背景视频音量",
+    "count": 6,
+    "riskLevel": "medium",
+    "detailedDescription": "<p>背景视频音量。</p>\n",
+    "detailedDescriptionMarkdown": "背景视频音量。",
+    "category": "system",
+    "scope": "permanent",
+    "tags": []
+  },
+  "_system_config_bgm_volume": {
+    "order": 45,
+    "type": "number",
+    "description": "背景音乐音量",
+    "count": 1,
+    "riskLevel": "medium",
+    "detailedDescription": "<p>背景音乐音量。</p>\n",
+    "detailedDescriptionMarkdown": "背景音乐音量。",
+    "category": "system",
+    "scope": "permanent",
+    "tags": []
+  },
+  "_system_config_se_volume": {
+    "order": 46,
+    "type": "number",
+    "description": "音效音量",
+    "count": 1,
+    "riskLevel": "medium",
+    "detailedDescription": "<p>音效音量。</p>\n",
+    "detailedDescriptionMarkdown": "音效音量。",
+    "category": "system",
+    "scope": "permanent",
+    "tags": []
+  },
+  "_config_ch_speed": {
+    "order": 47,
+    "type": "number",
+    "description": "文本显示速度",
+    "count": 5,
+    "riskLevel": "medium",
+    "detailedDescription": "<p>文本显示速度。</p>\n",
+    "detailedDescriptionMarkdown": "文本显示速度。",
+    "category": "system",
+    "scope": "permanent",
+    "tags": []
+  },
+  "fullscreen": {
+    "order": 48,
+    "type": "boolean",
+    "description": "是否开启全屏",
+    "count": 7,
+    "riskLevel": "medium",
+    "detailedDescription": "<p>是否开启全屏。</p>\n",
+    "detailedDescriptionMarkdown": "是否开启全屏。",
+    "category": "system",
+    "scope": "permanent",
+    "tags": []
+  },
+  "lightMode": {
+    "order": 49,
+    "type": "boolean",
+    "description": "是否开启轻量化模式",
+    "count": 10,
+    "riskLevel": "medium",
+    "detailedDescription": "<p>轻量模式开关。</p>\n",
+    "detailedDescriptionMarkdown": "轻量模式开关。",
+    "category": "system",
+    "scope": "permanent",
+    "tags": []
+  },
+  "censorship": {
+    "order": 50,
+    "type": "boolean",
+    "description": "是否开启【和谐魔法】",
+    "count": 16,
+    "riskLevel": "medium",
+    "detailedDescription": "<p>和谐魔法开关。</p>\n",
+    "detailedDescriptionMarkdown": "和谐魔法开关。",
+    "category": "system",
+    "scope": "permanent",
+    "tags": []
+  },
+  "saveListNo": {
+    "order": 51,
+    "type": "number",
+    "description": "当前存档页面",
+    "count": 4,
+    "riskLevel": "medium",
+    "detailedDescription": "<p>存档列表当前页码。</p>\n",
+    "detailedDescriptionMarkdown": "存档列表当前页码。",
+    "category": "system",
+    "scope": "temp",
+    "tags": []
+  },
+  "currentSaveNo": {
+    "order": 52,
+    "type": "string",
+    "description": "当前存档编号",
+    "count": 1,
+    "riskLevel": "medium",
+    "detailedDescription": "<p>上一次保存的存档编号。</p>\n",
+    "detailedDescriptionMarkdown": "上一次保存的存档编号。",
+    "category": "system",
+    "scope": "temp",
+    "tags": []
+  },
+  "_tap_effect": {
+    "order": 53,
+    "type": "object",
+    "description": "存储通过 [tap_effect_set] 预设的特效参数对象",
+    "count": 5,
+    "riskLevel": "critical",
+    "detailedDescription": "<p>存储通过 [tap_effect_set] 预设的特效参数对象。</p>\n",
+    "detailedDescriptionMarkdown": "存储通过 [tap_effect_set] 预设的特效参数对象。",
+    "category": "system",
+    "scope": "temp",
+    "tags": []
+  },
+  "initialVars": {
+    "order": 54,
+    "type": "object",
+    "description": "f变量初始化默认值",
+    "count": 1,
+    "riskLevel": "critical",
+    "detailedDescription": "<p><code>f</code>变量初始化默认值。</p>\n",
+    "detailedDescriptionMarkdown": "`f`变量初始化默认值。",
+    "category": "system",
+    "scope": "temp",
+    "tags": []
+  },
+  "memory": {
+    "order": 55,
+    "type": "object",
+    "description": "存储将应用于下一循环的变量",
+    "count": 14,
+    "riskLevel": "critical",
+    "detailedDescription": "<p>跨周目变量暂存区，存储将应用于下一循环的变量。</p>\n<p>实际游戏中未发现真正保存到下一周目的<code>f</code>变量。</p>\n",
+    "detailedDescriptionMarkdown": "跨周目变量暂存区，存储将应用于下一循环的变量。\n\n实际游戏中未发现真正保存到下一周目的`f`变量。",
+    "category": "system",
+    "scope": "permanent",
+    "tags": [
+      "content:loop"
+    ]
+  },
+  "record": {
+    "order": 56,
+    "type": "array",
+    "description": "记录各个label是否被访问过，便于提供已读提示和跳过功能等",
+    "count": 6,
+    "riskLevel": "critical",
+    "detailedDescription": "<p>记录各个label是否被访问过，便于提供已读提示和跳过功能等。</p>\n",
+    "detailedDescriptionMarkdown": "记录各个label是否被访问过，便于提供已读提示和跳过功能等。",
+    "category": "system",
+    "scope": "permanent",
+    "tags": [
+      "purpose:skip-content"
+    ]
+  },
+  "showMessage2": {
+    "order": 57,
+    "type": "boolean",
+    "description": "是否显示消息层2",
+    "count": 18,
+    "riskLevel": "high",
+    "detailedDescription": "<p>是否显示第二消息层；影响 MP、提示与 UI 的可见性。</p>\n",
+    "detailedDescriptionMarkdown": "是否显示第二消息层；影响 MP、提示与 UI 的可见性。",
+    "category": "system",
+    "scope": "permanent",
+    "tags": []
+  },
+  "_tb_cg_noimage": {
+    "order": 58,
+    "type": "string",
+    "description": "[?] 用途未知",
+    "count": 1,
+    "riskLevel": "low",
+    "detailedDescription": "<p>[?] 用途未知</p>\n",
+    "detailedDescriptionMarkdown": "[?] 用途未知",
+    "category": "system",
+    "scope": "temp",
+    "tags": []
+  },
+  "_tb_replay_noimage": {
+    "order": 59,
+    "type": "string",
+    "description": "[?] 用途未知",
+    "count": 1,
+    "riskLevel": "low",
+    "detailedDescription": "<p>[?] 用途未知</p>\n",
+    "detailedDescriptionMarkdown": "[?] 用途未知",
+    "category": "system",
+    "scope": "temp",
+    "tags": []
+  },
+  "cg_id": {
+    "order": 60,
+    "type": "object",
+    "description": "[?] 用途未知",
+    "count": 4,
+    "riskLevel": "low",
+    "detailedDescription": "<p>[?] 用途未知</p>\n",
+    "detailedDescriptionMarkdown": "[?] 用途未知",
+    "category": "system",
+    "scope": "permanent",
+    "tags": [
+      "purpose:complete-collection",
+      "content:gallery"
+    ]
+  },
+  "cg_view": {
+    "order": 61,
+    "type": "object",
+    "description": "[?] 用途未知",
+    "count": 4,
+    "riskLevel": "low",
+    "detailedDescription": "<p>[?] 用途未知</p>\n",
+    "detailedDescriptionMarkdown": "[?] 用途未知",
+    "category": "system",
+    "scope": "permanent",
+    "tags": [
+      "purpose:complete-collection",
+      "content:gallery"
+    ]
+  },
+  "replay_id": {
+    "order": 62,
+    "type": "object",
+    "description": "[?] 用途未知",
+    "count": 4,
+    "riskLevel": "low",
+    "detailedDescription": "<p>[?] 用途未知</p>\n",
+    "detailedDescriptionMarkdown": "[?] 用途未知",
+    "category": "system",
+    "scope": "permanent",
+    "tags": [
+      "purpose:complete-collection",
+      "content:gallery"
+    ]
+  },
+  "replay_view": {
+    "order": 63,
+    "type": "object",
+    "description": "[?] 用途未知",
+    "count": 5,
+    "riskLevel": "low",
+    "detailedDescription": "<p>[?] 用途未知</p>\n",
+    "detailedDescriptionMarkdown": "[?] 用途未知",
+    "category": "system",
+    "scope": "permanent",
+    "tags": [
+      "purpose:complete-collection",
+      "content:gallery"
+    ]
+  },
+  "system": {
+    "order": 64,
+    "type": "object",
+    "description": "[?] 用途未知",
+    "count": 0,
+    "riskLevel": "low",
+    "detailedDescription": "<p>[?] 用途未知</p>\n",
+    "detailedDescriptionMarkdown": "[?] 用途未知",
+    "category": "system",
+    "scope": "temp",
+    "tags": []
+  },
+  "hensuu": {
+    "order": 65,
+    "type": "boolean",
+    "description": "残留无用变量",
+    "count": 1,
+    "riskLevel": "low",
+    "detailedDescription": "<p>残留无用变量</p>\n",
+    "detailedDescriptionMarkdown": "残留无用变量",
+    "category": "system",
+    "tags": []
+  }
+}

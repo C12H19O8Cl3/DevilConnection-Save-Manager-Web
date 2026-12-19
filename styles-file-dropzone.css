@@ -1,0 +1,41 @@
+.file-dropzone {
+  position: relative;
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  box-sizing: border-box;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  background-color: #fff;
+  color: var(--darkerFont);
+  cursor: pointer;
+  transition: border-color 0.15s, background-color 0.15s;
+}
+
+.file-dropzone:hover {
+  border-color: #4d3657;
+  background-color: #4d36570a;
+}
+
+.file-dropzone-input {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.file-dropzone-title {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.file-dropzone-hint {
+  font-size: 16px;
+}

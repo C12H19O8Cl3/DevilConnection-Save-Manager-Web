@@ -1,0 +1,41 @@
+/*
+  面板切换动画（配合 <Transition name="page-forward|page-backward" mode="out-in">）：
+  向右切换时内容从右侧进入、向左滑出；向左切换时方向相反。
+*/
+
+.page-forward-enter-active,
+.page-forward-leave-active,
+.page-backward-enter-active,
+.page-backward-leave-active {
+  transition: opacity 0.16s ease, transform 0.16s ease;
+}
+
+.page-forward-enter-from {
+  opacity: 0;
+  transform: translateX(24px);
+}
+
+.page-forward-leave-to {
+  opacity: 0;
+  transform: translateX(-24px);
+}
+
+.page-backward-enter-from {
+  opacity: 0;
+  transform: translateX(-24px);
+}
+
+.page-backward-leave-to {
+  opacity: 0;
+  transform: translateX(24px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .page-forward-enter-active,
+  .page-forward-leave-active,
+  .page-backward-enter-active,
+  .page-backward-leave-active {
+    transition: none;
+  }
+}

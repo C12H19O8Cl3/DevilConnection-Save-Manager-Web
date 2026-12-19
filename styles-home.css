@@ -1,0 +1,363 @@
+.home-panel {
+  display: block;
+  padding: 8px;
+  border-radius: 4px;
+  border: 2px solid #ccc;
+  scale: 1;
+  transition: scale 0.1s, border 0.1s;
+}
+
+.home-panel:hover {
+  border: 2px solid #aaa;
+  scale: 0.98;
+}
+
+#home-container {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+/* 横向概览与照片区都不压缩，超出时由 #home-container 滚动 */
+#home-container>div {
+  flex: 0 0 auto;
+  min-height: 0;
+  display: flex;
+  gap: 12px;
+  box-sizing: border-box;
+}
+
+#home-container>div:first-child {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+}
+
+/* 头部面板占概览区第一列 */
+#home-panel-head {
+  flex: 0 0 auto;
+  min-width: 0;
+
+  /* 让内部的 h2 / h4 作为一组在面板内垂直居中 */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+}
+
+#home-panel-collection-list {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+}
+
+#home-panel-collection-list h3 {
+  margin: 0;
+  text-align: left;
+  font-size: 18px;
+}
+
+.home-collection-list {
+  display: flex;
+  flex: 0 1 70%;
+  flex-direction: column;
+  justify-content: space-evenly;
+  gap: 4px;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  list-style: none;
+}
+
+.home-collection-item {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 6px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.home-collection-item:hover {
+  border-color: #ccc;
+  background: #f5f5f5;
+}
+
+.home-collection-item.is-complete {
+  color: #666;
+}
+
+.home-collection-swatch {
+  flex: 0 0 auto;
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+}
+
+.home-collection-label {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.home-collection-count {
+  flex: 0 0 auto;
+  margin-left: auto;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+/* 用 flex 居中时，子元素的默认外边距会干扰居中，这里统一清除 */
+#home-panel-head>h2,
+#home-panel-head>h4 {
+  margin: 0;
+  width: 100%;
+}
+
+#home-neo-comment {
+  font-weight: normal;
+  color: #5da3ad;
+}
+
+/* 收集进度面板占据等宽第三列，圆环尺寸由 .ring-wrap 固定 */
+#home-panel-sticker {
+  flex: 0 0 auto;
+  align-self: stretch;
+  width: auto;
+  display: flex;
+  overflow: hidden;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+/*
+  圆环进度条：每个收集项各占一条同心圆环，互不遮挡。
+  给每条 .ring-seg 设 --ring-index（由外向内 0 起）、--progress(0~100)、--ring-color 即可。
+*/
+.ring-wrap {
+  --size: min(200px, 25vw);
+  --ring-thickness: 8px;
+  --ring-gap: 3px;
+
+  position: relative;
+  width: var(--size);
+  height: var(--size);
+  display: grid;
+  place-items: center;
+  isolation: isolate;
+}
+
+/* 每条同心圆环独立定位：inset 逐环递增，并用环状遮罩挖空中心 */
+.ring-slot,
+.ring-seg {
+  position: absolute;
+  inset: calc(var(--ring-index, 0) * (var(--ring-thickness) + var(--ring-gap)));
+  border-radius: 50%;
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - var(--ring-thickness)), #000 calc(100% - var(--ring-thickness)));
+  mask: radial-gradient(farthest-side, transparent calc(100% - var(--ring-thickness)), #000 calc(100% - var(--ring-thickness)));
+}
+
+/* 轨道：用本环颜色淡淡地铺满一圈，便于看出环的位置 */
+.ring-slot {
+  background: var(--ring-color);
+  opacity: 0.15;
+}
+
+/* 进度层：按 --progress 用扇形裁出 0~progress 的部分，其余部分透明露出轨道 */
+.ring-seg {
+  background: conic-gradient(from 0deg, var(--ring-color) calc(var(--progress, 0) * 1%), transparent 0);
+}
+
+/* 百分比文字放在进度层之外，避免被 mask 挖掉 */
+.ring-center {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-size: 21px;
+  line-height: 1;
+  font-weight: bold;
+  color: var(--darkerFont, rgba(0, 0, 0, 0.7));
+  pointer-events: none;
+}
+
+/* 图例：颜色 + 名称 + 进度(current/max) */
+.ring-legend {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 13px;
+}
+
+.ring-legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  line-height: 1.4;
+}
+
+.ring-legend-swatch {
+  flex: 0 0 auto;
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+}
+
+.ring-legend-label {
+  white-space: nowrap;
+}
+
+.ring-legend-value {
+  margin-left: auto;
+  color: var(--darkerFont, rgba(0, 0, 0, 0.7));
+  font-size: 12px;
+}
+
+#photo-preview {
+  z-index: 99999;
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  right: auto;
+  bottom: auto;
+  margin: 0;
+  transform: translate(-50%, -50%);
+  max-width: calc(100vw - 24px);
+  max-height: calc(100vh - 24px);
+  max-height: calc(100dvh - 24px);
+  box-sizing: border-box;
+  padding: 8px;
+  border-radius: 10px;
+  border: 2px solid #999;
+  background: whitesmoke;
+  overflow: auto;
+  scrollbar-width: none;
+}
+
+#photo-preview::-webkit-scrollbar {
+  display: none;
+}
+
+#photo-preview::backdrop {
+  background: rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+#collection-details-dialog {
+  z-index: 99999;
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  right: auto;
+  bottom: auto;
+  width: min(640px, calc(100vw - 24px));
+  max-height: calc(100vh - 24px);
+  max-height: calc(100dvh - 24px);
+  margin: 0;
+  padding: 8px;
+  transform: translate(-50%, -50%);
+  box-sizing: border-box;
+  overflow-y: auto;
+  border: 2px solid #999;
+  border-radius: 10px;
+  background: whitesmoke;
+}
+
+#collection-details-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.collection-detail-list {
+  max-height: min(60vh, 560px);
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  list-style: none;
+}
+
+.collection-detail-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2px;
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+}
+
+.collection-detail-item small {
+  color: #666;
+}
+
+.collection-item-left {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  flex: 1 0 auto;
+}
+
+.collection-item-left > span, .collection-item-left > small {
+  display: block;
+  flex: 1 0 auto;
+}
+
+.collection-check {
+  display: block;
+  width: 20px;
+  height: 20px;
+  flex: 0 0 auto;
+}
+
+.photo-preview-modal {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.photo-preview-img {
+  display: block;
+  max-width: min(1280px, calc(100vw - 48px));
+  max-height: min(860px, calc(100vh - 128px));
+  max-height: min(860px, calc(100dvh - 128px));
+  width: auto;
+  height: auto;
+  margin: 0 auto;
+  object-fit: contain;
+  border-radius: 4px;
+  border: 2px solid #ccc;
+  box-sizing: border-box;
+}
+
+.photo-preview-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.photo-preview-date {
+  color: var(--darkerFont, rgba(0, 0, 0, 0.7));
+  overflow-wrap: anywhere;
+}
+
