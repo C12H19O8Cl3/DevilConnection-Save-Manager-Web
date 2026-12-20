@@ -36,3 +36,6 @@
 | `vue-3.5.47.js`、`jszip-3.10.1.js`、`markdown-it-14.3.4.js`、`jquery-4.1.0.js` | 本地打包的前端依赖 |
 | `mocksav/` | 示例存档数据 |
 | `start.bat` | 在端口 5071 启动 Python 静态文件服务器 |
+
+## 许可 
+本项目代码基于 MIT，第三方依赖声明见 [NOTICE.md](./NOTICE.md)
